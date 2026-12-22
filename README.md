@@ -1,1 +1,1 @@
-# -Bank-Campaign-Targeting-System-
+# Bank-Campaign-Targeting-System
